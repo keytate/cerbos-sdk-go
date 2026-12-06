@@ -15,6 +15,7 @@ func DefaultTLSConfig() *tls.Config {
 	return &tls.Config{
 		MinVersion: tls.VersionTLS12,
 		CurvePreferences: []tls.CurveID{
+			tls.X25519MLKEM768,
 			tls.CurveP256,
 			tls.X25519,
 		},
